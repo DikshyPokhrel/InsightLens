@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+openai
+pandas
+numpy
+sentence-transformers
+transformers
+faiss-cpu
+torch
+gunicorn
